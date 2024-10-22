@@ -1,6 +1,17 @@
 # Representation Model
 TODO
-## HalResourceWrapper
+## Resource Wrapping
 TODO
-## HalListWrapper
+## Multiple Resources
 TODO
+## Paging
+
+# Link Building
+TODO
+## Link & Link Relations
+TODO
+## Manually Building Links
+## Using URI Templates
+## Using SpringControllerLinkBuilder
+
+# Assemblers
