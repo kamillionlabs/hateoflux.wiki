@@ -34,7 +34,7 @@ Spring's HATEOAS is a comprehensive package that offers much more functionality 
 | Functionalities                                      | Spring HATEOAS                                                                | hateoflux                                          |
 |------------------------------------------------------|-------------------------------------------------------------------------------|----------------------------------------------------|
 | Representation Model                                 | ✅ `EntityModel`, `CollectionModel`, `PagedModel`                              | ✅ `HalResourceWrapper`, `HalListWrapper`           |
-| `linkTo()` on controller method                      | ✅  With `WebMvcLinkBuilder` for MVC <br/>and `WebFluxLinkBuilder` for WebFlux | ✅  With `SpringControllerLinkBuilder`              |
+| `linkTo()` on controller method                      | ✅  With `WebMvcLinkBuilder` for MVC and `WebFluxLinkBuilder` for WebFlux | ✅  With `SpringControllerLinkBuilder`              |
 | URI templates as links (query and path parameters)   | ✅                                                                             | ✅                                                  |
 | Manual expansion of URIs (query and path parameters) | ✅                                                                             | ✅                                                  |
 | Assemblers                                           | ✅                                                                             | ✅                                                  |
