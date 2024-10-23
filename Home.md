@@ -39,7 +39,7 @@ Spring's HATEOAS is a comprehensive package that offers much more functionality 
 | Manual expansion of URIs (query and path parameters) | ✅                                                                             | ✅                                                  |
 | Assemblers                                           | ✅                                                                             | ✅                                                  |
 | Serialization                                        | ✅                                                                             | ✅                                                  |
-| Deserialization                                      | ✅                                                                             | ❌ only designed for server to client communication |
-| Media Types                                          | ✅ various                                                                     | ❌ only `application/hal+json`                      |
+| Deserialization                                      | ✅                                                                             | ⚠️ only designed for server to client communication |
+| Media Types                                          | ✅ various                                                                     | ⚠️ only `application/hal+json`                      |
 | Affordance                                           | ✅                                                                             | ❌                                                  |
 | Curie                                                | ✅                                                                             | ❌                                                  |
